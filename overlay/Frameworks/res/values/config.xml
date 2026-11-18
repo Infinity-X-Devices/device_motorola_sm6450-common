@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <!--Copyright (c) 2012-2016, The Linux Foundation. All rights reserved
 
     Not a Contribution.
@@ -35,6 +34,9 @@
     <!-- Note: This config is deprecated, use config_pinnerCameraPinBytes instead.
          True if camera app should be pinned via Pinner Service -->
     <bool name="config_pinnerCameraApp">true</bool>
+
+    <!-- Whether or not wcg mode should be enabled on this device -->
+    <bool name="config_enableWcgMode">true</bool>
 
     <!-- Bytes that the PinnerService will pin for Home app -->
     <integer name="config_pinnerHomePinBytes">6291456</integer>
