@@ -482,6 +482,11 @@ on property:vendor.post_boot.parsed=1
     write /sys/devices/system/cpu/cpu4/core_ctl/offline_delay_ms 200
     write /proc/sys/walt/input_boost/input_boost_freq "1324800 0 0 0 1190400 0 0 0"
     write /proc/sys/walt/input_boost/input_boost_ms 120
+    # Restore PowerHAL group writes after post-boot tuning.
+    chown system system /sys/class/kgsl/kgsl-3d0/devfreq/min_freq
+    chown system system /sys/class/kgsl/kgsl-3d0/devfreq/max_freq
+    chmod 0660 /sys/class/kgsl/kgsl-3d0/devfreq/min_freq
+    chmod 0660 /sys/class/kgsl/kgsl-3d0/devfreq/max_freq
     setprop vendor.powerhal.init 1
 
 on property:ro.vendor.ril.mbn_copy_completed=1

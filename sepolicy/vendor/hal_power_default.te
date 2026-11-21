@@ -6,10 +6,11 @@ rw_dir_file(hal_power_default, vendor_sysfs_devfreq)
 rw_dir_file(hal_power_default, vendor_sysfs_kgsl)
 rw_dir_file(hal_power_default, vendor_sysfs_msm_perf)
 
-# ADPF sched_setattr (uclamp) on rendering threads
+# ADPF scheduling access
 allow hal_power_default self:capability sys_nice;
 allow hal_power_default {
     appdomain
     hal_graphics_composer_default
     surfaceflinger
-}:process setsched;
+    system_server
+}:process { getsched setsched };
