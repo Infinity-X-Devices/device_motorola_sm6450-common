@@ -166,7 +166,7 @@
                 "816000000"
             ],
             "DefaultIndex": 3,
-            "ResetOnInit": false
+            "ResetOnInit": true
         },
         {
             "Name": "GpuIdleTimer",
@@ -382,7 +382,7 @@
                 "1651200",
                 "1497600",
                 "940800",
-                "1110000"
+                "1113600"
             ],
             "DefaultIndex": 4,
             "ResetOnInit": true
@@ -412,7 +412,7 @@
                 "1651200",
                 "1497600",
                 "960000",
-                "1190000"
+                "1190400"
             ],
             "DefaultIndex": 5,
             "ResetOnInit": true
@@ -440,7 +440,7 @@
                 "1497600",
                 "1113600",
                 "940800",
-                "614400"
+                "691200"
             ],
             "DefaultIndex": 3,
             "ResetOnInit": true
@@ -624,8 +624,33 @@
                 "/sys/devices/system/cpu/bus_dcvs/DDR/19091000.qcom,bwmon-ddr/sample_ms"
             ],
             "Values": [
+                "16",
                 "33",
                 "4"
+            ],
+            "DefaultIndex": 2,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "DdrBwmonHistMemory",
+            "Paths": [
+                "/sys/devices/system/cpu/bus_dcvs/DDR/19091000.qcom,bwmon-ddr/hist_memory"
+            ],
+            "Values": [
+                "0",
+                "20"
+            ],
+            "DefaultIndex": 1,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "DdrBwmonHystTriggerCount",
+            "Paths": [
+                "/sys/devices/system/cpu/bus_dcvs/DDR/19091000.qcom,bwmon-ddr/hyst_trigger_count"
+            ],
+            "Values": [
+                "0",
+                "3"
             ],
             "DefaultIndex": 1,
             "ResetOnInit": true
@@ -865,24 +890,6 @@
         },
         {
             "PowerHint": "INTERACTION",
-            "Node": "CpuMinFreq",
-            "Value": "0:1113600 1:1113600 2:1113600 3:1113600 4:1190400 5:1190400 6:1190400 7:1190400",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "INTERACTION",
-            "Node": "GpuMinFreq",
-            "Value": "600000000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "INTERACTION",
-            "Node": "GpuIdleTimer",
-            "Value": "10000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "INTERACTION",
             "Node": "UclampTAMin",
             "Value": "20",
             "Duration": 0
@@ -1034,37 +1041,37 @@
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "UclampTAMin",
             "Value": "50",
-            "Duration": 600
+            "Duration": 300
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "BigCoreCtlMinCpus",
             "Value": "4",
-            "Duration": 600
+            "Duration": 300
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "GpuMinFreq",
             "Value": "600000000",
-            "Duration": 600
+            "Duration": 300
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "GpuIdleTimer",
             "Value": "10000",
-            "Duration": 600
+            "Duration": 300
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "DdrBoostFreq",
             "Value": "1555000",
-            "Duration": 600
+            "Duration": 300
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "L3BoostFreq",
             "Value": "1190400",
-            "Duration": 600
+            "Duration": 300
         },
         {
             "PowerHint": "DISPLAY_UPDATE_IMMINENT",
@@ -1107,30 +1114,6 @@
             "Node": "L3BoostFreq",
             "Value": "806400",
             "Duration": 80
-        },
-        {
-            "PowerHint": "LAUNCH",
-            "Node": "CpuMinFreq",
-            "Value": "0:1804800 1:1804800 2:1804800 3:1804800 4:2400000 5:2400000 6:2400000 7:2400000",
-            "Duration": 2500
-        },
-        {
-            "PowerHint": "LAUNCH",
-            "Node": "GpuMinFreq",
-            "Value": "816000000",
-            "Duration": 2500
-        },
-        {
-            "PowerHint": "LAUNCH",
-            "Node": "GpuIdleTimer",
-            "Value": "10000",
-            "Duration": 2500
-        },
-        {
-            "PowerHint": "LAUNCH",
-            "Node": "CpuDmaLatency",
-            "Value": "1",
-            "Duration": 2500
         },
         {
             "PowerHint": "LAUNCH",
@@ -1907,56 +1890,20 @@
         },
         {
             "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "CpuMinFreq",
-            "Value": "0:1113600 1:1113600 2:1113600 3:1113600 4:1190400 5:1190400 6:1190400 7:1190400",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "GpuMinFreq",
-            "Value": "816000000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "GpuIdleTimer",
-            "Value": "10000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "DdrBoostFreq",
-            "Value": "2092000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "DdrBwmonMinFreq",
-            "Value": "2092000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "L3BoostFreq",
-            "Value": "1420800",
+            "Value": "500000000",
             "Duration": 0
         },
         {
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "UclampTAMin",
-            "Value": "50",
+            "Value": "20",
             "Duration": 0
         },
         {
             "PowerHint": "EXPENSIVE_RENDERING",
             "Node": "UclampTALatency",
             "Value": "1",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "BigCoreCtlMinCpus",
-            "Value": "4",
             "Duration": 0
         },
         {
@@ -1997,38 +1944,8 @@
         },
         {
             "PowerHint": "GAME",
-            "Node": "CpuMinFreq",
-            "Value": "0:1497600 1:1497600 2:1497600 3:1497600 4:1900800 5:1900800 6:1900800 7:1900800",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "GAME",
-            "Node": "GpuMinFreq",
-            "Value": "600000000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "GAME",
-            "Node": "GpuIdleTimer",
-            "Value": "10000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "GAME",
-            "Node": "DdrBoostFreq",
-            "Value": "1708000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "GAME",
-            "Node": "L3BoostFreq",
-            "Value": "1382400",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "GAME",
             "Node": "UclampTAMin",
-            "Value": "50",
+            "Value": "20",
             "Duration": 0
         },
         {
@@ -2052,13 +1969,13 @@
         {
             "PowerHint": "GAME",
             "Node": "WaltSchedUpmigrate",
-            "Value": "45",
+            "Value": "55",
             "Duration": 0
         },
         {
             "PowerHint": "GAME",
             "Node": "WaltSchedDownmigrate",
-            "Value": "35",
+            "Value": "45",
             "Duration": 0
         },
         {
@@ -2071,12 +1988,6 @@
             "PowerHint": "GAME",
             "Node": "WaltSchedGroupDownmigrate",
             "Value": "55",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "GAME",
-            "Node": "BigCoreCtlMinCpus",
-            "Value": "4",
             "Duration": 0
         },
         {
@@ -2143,6 +2054,18 @@
             "PowerHint": "CAMERA_STREAMING_LOW",
             "Node": "DdrBwmonSampleMs",
             "Value": "33",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_LOW",
+            "Node": "DdrBwmonHistMemory",
+            "Value": "0",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_LOW",
+            "Node": "DdrBwmonHystTriggerCount",
+            "Value": "0",
             "Duration": 0
         },
         {
@@ -2233,6 +2156,18 @@
             "PowerHint": "CAMERA_STREAMING_MID",
             "Node": "DdrBwmonSampleMs",
             "Value": "33",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_MID",
+            "Node": "DdrBwmonHistMemory",
+            "Value": "0",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_MID",
+            "Node": "DdrBwmonHystTriggerCount",
+            "Value": "0",
             "Duration": 0
         },
         {
@@ -2304,7 +2239,19 @@
         {
             "PowerHint": "CAMERA_STREAMING_HIGH",
             "Node": "DdrBwmonSampleMs",
-            "Value": "33",
+            "Value": "16",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_HIGH",
+            "Node": "DdrBwmonHistMemory",
+            "Value": "0",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "CAMERA_STREAMING_HIGH",
+            "Node": "DdrBwmonHystTriggerCount",
+            "Value": "0",
             "Duration": 0
         },
         {
