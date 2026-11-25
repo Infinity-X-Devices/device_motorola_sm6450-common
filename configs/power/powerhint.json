@@ -921,13 +921,13 @@
         {
             "PowerHint": "INTERACTION",
             "Node": "WaltPolicy0Boost",
-            "Value": "15",
+            "Value": "10",
             "Duration": 0
         },
         {
             "PowerHint": "INTERACTION",
             "Node": "WaltPolicy4Boost",
-            "Value": "15",
+            "Value": "10",
             "Duration": 0
         },
         {
@@ -1041,37 +1041,37 @@
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "UclampTAMin",
             "Value": "50",
-            "Duration": 300
+            "Duration": 250
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "BigCoreCtlMinCpus",
             "Value": "4",
-            "Duration": 300
+            "Duration": 250
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "GpuMinFreq",
-            "Value": "600000000",
-            "Duration": 300
+            "Value": "500000000",
+            "Duration": 250
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "GpuIdleTimer",
             "Value": "10000",
-            "Duration": 300
+            "Duration": 250
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "DdrBoostFreq",
             "Value": "1555000",
-            "Duration": 300
+            "Duration": 250
         },
         {
             "PowerHint": "INTERACTION_FLOORS",
             "Node": "L3BoostFreq",
             "Value": "1190400",
-            "Duration": 300
+            "Duration": 250
         },
         {
             "PowerHint": "DISPLAY_UPDATE_IMMINENT",
@@ -1100,7 +1100,7 @@
         {
             "PowerHint": "DISPLAY_UPDATE_IMMINENT",
             "Node": "GpuMinFreq",
-            "Value": "600000000",
+            "Value": "500000000",
             "Duration": 80
         },
         {
@@ -1119,199 +1119,199 @@
             "PowerHint": "LAUNCH",
             "Node": "UclampTAMin",
             "Value": "100",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "UclampFGMin",
             "Value": "50",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "UclampTALatency",
             "Value": "1",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "UclampFGLatency",
             "Value": "1",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedBoost",
             "Value": "1",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy0Boost",
             "Value": "25",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy4Boost",
             "Value": "25",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy0HispeedFreq",
             "Value": "1804800",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy0HispeedLoad",
             "Value": "70",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy4HispeedFreq",
             "Value": "2400000",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy4HispeedLoad",
             "Value": "70",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy0AdaptiveLowFreq",
             "Value": "1497600",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy0AdaptiveHighFreq",
             "Value": "1804800",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy4AdaptiveLowFreq",
             "Value": "1651200",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy4AdaptiveHighFreq",
             "Value": "2400000",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy0RtgBoostFreq",
             "Value": "1497600",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltPolicy4RtgBoostFreq",
             "Value": "1651200",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedUpmigrate",
             "Value": "35",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedDownmigrate",
             "Value": "30",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedGroupUpmigrate",
             "Value": "45",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedGroupDownmigrate",
             "Value": "40",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedBusyHystEnableCpus",
             "Value": "255",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltSchedBusyHystNs",
             "Value": "39000000",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "BigCoreCtlMinCpus",
             "Value": "4",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltMinTaskUtilForColocation",
             "Value": "0",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltMinTaskUtilForBoost",
             "Value": "0",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "WaltMinTaskUtilForUclamp",
             "Value": "0",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "DdrBoostFreq",
             "Value": "2092000",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "DdrBwmonMinFreq",
             "Value": "2092000",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "DdrMemlatGoldMinFreq",
             "Value": "2092000",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "L3BoostFreq",
             "Value": "1420800",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "L3MemlatGoldMinFreq",
             "Value": "1420800",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "LAUNCH",
             "Node": "DdrQosBoostFreq",
             "Value": "1",
-            "Duration": 2500
+            "Duration": 2000
         },
         {
             "PowerHint": "GAME_LOADING",
@@ -1574,6 +1574,16 @@
         },
         {
             "PowerHint": "LOW_POWER",
+            "Type": "MaskHint",
+            "Value": "INTERACTION_FLOORS"
+        },
+        {
+            "PowerHint": "LOW_POWER",
+            "Type": "MaskHint",
+            "Value": "EXPENSIVE_RENDERING"
+        },
+        {
+            "PowerHint": "LOW_POWER",
             "Node": "CpuMaxFreq",
             "Value": "0:1497600 1:1497600 2:1497600 3:1497600 4:1497600 5:1497600 6:1497600 7:1497600",
             "Duration": 0
@@ -1622,8 +1632,14 @@
         },
         {
             "PowerHint": "LOW_POWER",
+            "Node": "WaltSchedGroupUpmigrate",
+            "Value": "100",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "LOW_POWER",
             "Node": "WaltSchedGroupDownmigrate",
-            "Value": "90",
+            "Value": "80",
             "Duration": 0
         },
         {
@@ -1755,7 +1771,7 @@
         {
             "PowerHint": "DISPLAY_INACTIVE",
             "Node": "WaltSchedGroupDownmigrate",
-            "Value": "95",
+            "Value": "80",
             "Duration": 0
         },
         {
@@ -1867,7 +1883,7 @@
         {
             "PowerHint": "DEVICE_IDLE",
             "Node": "WaltSchedGroupDownmigrate",
-            "Value": "95",
+            "Value": "80",
             "Duration": 0
         },
         {
@@ -1880,6 +1896,24 @@
             "PowerHint": "DEVICE_IDLE",
             "Node": "WaltInputBoostMs",
             "Value": "0",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "DEVICE_IDLE",
+            "Node": "AdpfProfileDefault",
+            "Value": "ADPF_LOW_POWER",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "DEVICE_IDLE",
+            "Node": "AdpfProfileSF",
+            "Value": "ADPF_LOW_POWER",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "DEVICE_IDLE",
+            "Node": "AdpfProfileGame",
+            "Value": "ADPF_LOW_POWER",
             "Duration": 0
         },
         {
@@ -2000,6 +2034,24 @@
             "PowerHint": "GAME",
             "Node": "WaltMinTaskUtilForBoost",
             "Value": "0",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "GAME",
+            "Node": "BigCoreCtlMinCpus",
+            "Value": "3",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "GAME",
+            "Node": "GpuIdleTimer",
+            "Value": "10000",
+            "Duration": 0
+        },
+        {
+            "PowerHint": "GAME",
+            "Node": "DdrBoostFreq",
+            "Value": "1353600",
             "Duration": 0
         },
         {
@@ -2454,10 +2506,10 @@
             "UclampMin_Init": 128,
             "UclampMin_LoadUp": 512,
             "UclampMin_LoadReset": 128,
-            "UclampMin_High": 512,
+            "UclampMin_High": 640,
             "UclampMin_Low": 0,
             "ReportingRateLimitNs": 8333333,
-            "TargetTimeFactor": 1.0,
+            "TargetTimeFactor": 0.95,
             "StaleTimeFactor": 5.0,
             "GpuBoost": false,
             "HeuristicBoost_On": true,
@@ -2522,7 +2574,7 @@
             "SamplingWindow_D": 1,
             "UclampMin_On": true,
             "UclampMin_Init": 205,
-            "UclampMin_LoadUp": 384,
+            "UclampMin_LoadUp": 512,
             "UclampMin_LoadReset": 256,
             "UclampMin_High": 896,
             "UclampMin_Low": 0,
